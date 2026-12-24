@@ -1,0 +1,20 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Spatula</title>
+        <sparkle:bundleIdentifier>blue.muffin.tft.spatula</sparkle:bundleIdentifier>
+        <item>
+            <title>0.2.1</title>
+            <pubDate>Thu, 24 Dec 2026 19:00:20 +0100</pubDate>
+            <sparkle:version>26.1224.10</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/GinMitch/spatula-assets/releases/download/v0.2.1/Spatula-0.2.1.dmg" length="6170844" type="application/octet-stream" sparkle:edSignature="vCnKEmGnYhGsl1pdydEGoeumVw+n9DZSQKjUy4o815wIFjHH3A9QsiBzyd0abtQtciGt5PwkyVRnQKBCSZJYAA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 5kBELzcQT9b3DUjzZjFM04MBKI/KFHgM3xpEV8FZBi2/rjuBI/6EEpxZCHV4ejZeuYTpyN9XdssP5x2yz07bBw==
+length: 1218
+-->
