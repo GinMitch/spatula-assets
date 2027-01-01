@@ -2,7 +2,7 @@
 
 Spatula is a Mac menu bar app that shows team comp guides over Teamfight Tactics while you play.
 
-**[Download Spatula](https://github.com/GinMitch/spatula-assets/releases/download/v0.2.2/Spatula-0.2.2.dmg)** (DMG).
+**[Download Spatula](https://github.com/GinMitch/spatula-assets/releases/download/v0.2.3/Spatula-0.2.3.dmg)** (DMG).
 
 You need an Apple silicon Mac with macOS 26 or later.
 

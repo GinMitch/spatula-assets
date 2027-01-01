@@ -7,6 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Spatula</title>
         <sparkle:bundleIdentifier>blue.muffin.tft.spatula</sparkle:bundleIdentifier>
         <item>
+            <title>0.2.3</title>
+            <pubDate>Fri, 01 Jan 2027 20:57:19 +0100</pubDate>
+            <sparkle:version>27.0101.3</sparkle:version>
+            <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/GinMitch/spatula-assets/releases/download/v0.2.3/Spatula-0.2.3.dmg" length="6223068" type="application/octet-stream" sparkle:edSignature="MDcdGvXFIKoLrJPce4M87a27i6rptlcNV/nX7tBwOTO4r98VEk/UaoJCBYY3WCkXR9MI6pQ8T8O687VN5/+lBg=="/>
+        </item>
+        <item>
             <title>0.2.2</title>
             <pubDate>Sun, 27 Dec 2026 20:59:29 +0100</pubDate>
             <sparkle:version>26.1227.2</sparkle:version>
@@ -27,6 +36,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: YH0+jSYeqsJwsBOWFsq9/XbWdszQ3jnKxbae3me8Aq4vh/ffyVjjHxZ4LOUx9i/uQHa8xxrhoS9tpAIfDNGBAQ==
-length: 1903
+edSignature: O/M+J+WIPvhVn/Ob+HLLpzI3Qw+zPpDVRyMc+EF2Ly41d16ijtUyA63Kvcf7xgyt9wiDJjC51ax95i/VHH8EDA==
+length: 2596
 -->
